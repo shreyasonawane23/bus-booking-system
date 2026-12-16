@@ -1,0 +1,38 @@
+
+# Environment variables and private credentials
+.env
+.env.*
+!.env.example
+**/razorpay_config.php
+**/db.local.php
+**/config.local.php
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary diagnostic files
+/info.php
+/test_razorpay.php
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.old
+
+# Generated tickets and exports
+ticket_*.pdf
+*.csv
+
+# Database backups
+database/*_backup.sql
+database/*_local.sql
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
